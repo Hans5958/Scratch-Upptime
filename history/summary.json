@@ -11,8 +11,8 @@
     "uptimeMonth": "99.19%",
     "uptimeYear": "99.80%",
     "time": 126,
-    "timeDay": 27,
-    "timeWeek": 97,
+    "timeDay": 38,
+    "timeWeek": 60,
     "timeMonth": 87,
     "timeYear": 119,
     "dailyMinutesDown": {
@@ -38,9 +38,9 @@
     "uptimeMonth": "99.19%",
     "uptimeYear": "99.86%",
     "time": 120,
-    "timeDay": 17,
-    "timeWeek": 136,
-    "timeMonth": 94,
+    "timeDay": 73,
+    "timeWeek": 135,
+    "timeMonth": 95,
     "timeYear": 115,
     "dailyMinutesDown": {
       "2026-02-07": 117,
@@ -56,7 +56,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/download.scratch.mit.edu.ico",
     "slug": "download-server-1",
     "status": "down",
-    "uptime": "51.38%",
+    "uptime": "51.37%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
@@ -67,7 +67,8 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-03": 1372,
+      "2026-12-04": 725,
+      "2026-12-03": 1440,
       "2026-12-02": 1440,
       "2026-12-01": 1440,
       "2026-11-30": 1440,
@@ -430,8 +431,7 @@
       "2025-12-08": 1440,
       "2025-12-07": 1440,
       "2025-12-06": 1440,
-      "2025-12-05": 1440,
-      "2025-12-04": 1440
+      "2025-12-05": 1440
     }
   },
   {
@@ -445,10 +445,10 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "77.05%",
-    "time": 1498,
-    "timeDay": 2723,
-    "timeWeek": 2566,
-    "timeMonth": 3578,
+    "time": 1497,
+    "timeDay": 1797,
+    "timeWeek": 2099,
+    "timeMonth": 3445,
     "timeYear": 1684,
     "dailyMinutesDown": {
       "2025-12-26": 29,
@@ -551,8 +551,8 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 106,
-    "timeDay": 16,
-    "timeWeek": 87,
+    "timeDay": 84,
+    "timeWeek": 80,
     "timeMonth": 103,
     "timeYear": 100,
     "dailyMinutesDown": {}
@@ -569,9 +569,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 199,
-    "timeDay": 35,
-    "timeWeek": 146,
-    "timeMonth": 144,
+    "timeDay": 57,
+    "timeWeek": 142,
+    "timeMonth": 141,
     "timeYear": 185,
     "dailyMinutesDown": {}
   },
@@ -587,12 +587,13 @@
     "uptimeMonth": "1.38%",
     "uptimeYear": "0.00%",
     "time": 79,
-    "timeDay": 26,
-    "timeWeek": 52,
+    "timeDay": 22,
+    "timeWeek": 44,
     "timeMonth": 65,
     "timeYear": 75,
     "dailyMinutesDown": {
-      "2026-12-03": 1372,
+      "2026-12-04": 725,
+      "2026-12-03": 1440,
       "2026-12-02": 1440,
       "2026-12-01": 1440,
       "2026-11-30": 1440,
@@ -955,8 +956,7 @@
       "2025-12-08": 1440,
       "2025-12-07": 1440,
       "2025-12-06": 1440,
-      "2025-12-05": 1440,
-      "2025-12-04": 1440
+      "2025-12-05": 1440
     }
   },
   {
@@ -965,16 +965,16 @@
     "icon": "https://icons.duckduckgo.com/ip3/assets.scratch.mit.edu.ico",
     "slug": "assets-server",
     "status": "up",
-    "uptime": "57.34%",
+    "uptime": "57.35%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
-    "uptimeYear": "42.83%",
-    "time": 929,
-    "timeDay": 10,
-    "timeWeek": 70,
+    "uptimeYear": "42.98%",
+    "time": 927,
+    "timeDay": 32,
+    "timeWeek": 67,
     "timeMonth": 81,
-    "timeYear": 705,
+    "timeYear": 701,
     "dailyMinutesDown": {
       "2026-06-30": 886,
       "2026-06-29": 1440,
@@ -1183,8 +1183,7 @@
       "2025-12-08": 1440,
       "2025-12-07": 1440,
       "2025-12-06": 1440,
-      "2025-12-05": 1440,
-      "2025-12-04": 1440
+      "2025-12-05": 1440
     }
   },
   {
@@ -1198,10 +1197,10 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 78,
-    "timeDay": 18,
-    "timeWeek": 50,
-    "timeMonth": 68,
+    "time": 79,
+    "timeDay": 58,
+    "timeWeek": 61,
+    "timeMonth": 66,
     "timeYear": 84,
     "dailyMinutesDown": {}
   },
@@ -1217,9 +1216,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "73.58%",
     "time": 264,
-    "timeDay": 192,
-    "timeWeek": 178,
-    "timeMonth": 190,
+    "timeDay": 142,
+    "timeWeek": 171,
+    "timeMonth": 185,
     "timeYear": 256,
     "dailyMinutesDown": {
       "2025-12-22": 161,
@@ -1356,10 +1355,10 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 241,
-    "timeDay": 88,
-    "timeWeek": 138,
-    "timeMonth": 183,
+    "time": 242,
+    "timeDay": 237,
+    "timeWeek": 173,
+    "timeMonth": 192,
     "timeYear": 219,
     "dailyMinutesDown": {}
   },
@@ -1375,9 +1374,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 157,
-    "timeDay": 143,
-    "timeWeek": 182,
-    "timeMonth": 190,
+    "timeDay": 129,
+    "timeWeek": 173,
+    "timeMonth": 191,
     "timeYear": 166,
     "dailyMinutesDown": {}
   },
@@ -1387,18 +1386,19 @@
     "icon": "https://icons.duckduckgo.com/ip3/translate-service.scratch.mit.edu.ico",
     "slug": "translation-service",
     "status": "down",
-    "uptime": "39.97%",
+    "uptime": "39.96%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
     "uptimeYear": "0.00%",
     "time": 184,
-    "timeDay": 156,
-    "timeWeek": 154,
-    "timeMonth": 183,
+    "timeDay": 113,
+    "timeWeek": 148,
+    "timeMonth": 179,
     "timeYear": 181,
     "dailyMinutesDown": {
-      "2026-12-03": 1372,
+      "2026-12-04": 725,
+      "2026-12-03": 1440,
       "2026-12-02": 1440,
       "2026-12-01": 1440,
       "2026-11-30": 1440,
@@ -1761,8 +1761,7 @@
       "2025-12-08": 1440,
       "2025-12-07": 1440,
       "2025-12-06": 1440,
-      "2025-12-05": 1440,
-      "2025-12-04": 1440
+      "2025-12-05": 1440
     }
   }
 ]
